@@ -174,7 +174,7 @@ python -X utf8 scripts/verify_week09_revised.py
 
 ### 讀回驗證
 
-用 Notebook 第 6-2 節同一段程式（檢查每個 `text == cleaned_text[start:end]`）讀回 `results/` 的四份 JSON，全部通過（片段數 2、2、8、11）。這一步在本機執行，沒有把檔案上傳到 Colab 再跑一次。
+用 Notebook 第 6-2 節同一段程式（檢查每個 `text == cleaned_text[start:end]`）讀回 `results/` 的四份 JSON，全部通過（片段數 2、2、8、11）。另外在 Colab 上傳四個範例檔與 `document.chunks.json`（sample.txt，size=120、overlap=20）後全部重新執行（2026-12-01），第 6 節得到 121 字元、2 段，6-2 顯示「實際下載檔回查通過，片段數：2」，所有格子都沒有錯誤。注意：Colab 執行階段重置後上傳的檔案會被刪除，重跑前要重新上傳。
 
 ### AI 協助
 
