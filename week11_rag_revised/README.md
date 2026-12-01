@@ -128,7 +128,7 @@ OpenAI代管的File Search只在Notebook第12節做概念比較，本App不包�
 |---|---|---|
 | HW1 正常 | `rag_record.json` | 實際下載檔回查通過：context有 2 段，都來自取回的證據 |
 | HW2 資訊不足 | `rag_record (1).json` | 實際下載檔回查通過：context有 2 段，都來自取回的證據 |
-| HW3 文件外 | `rag_record (2).json` | 實際下載檔回查通過：context有 0 段（沒有證據，未呼叫回答模型） |
+| HW3 文件外 | `rag_record (2).json` | 實際下載檔回查通過：context有 0 段，都來自取回的證據（沒有證據，所以 0 段、未呼叫回答模型） |
 
 10-1 格一次只保留最後一次的輸出，所以跑完後把 path 改回老師原本的 `rag_record.json` 再執行 HW1 並存檔；Notebook 上看到的是 HW1 的結果，HW2、HW3 的輸出記錄在上表。
 
