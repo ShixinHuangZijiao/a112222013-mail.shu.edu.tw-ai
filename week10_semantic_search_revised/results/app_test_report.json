@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-11",
+  "execution": "本機 Streamlit AppTest；非真人瀏覽器或 Colab 執行階段",
+  "python": "3.11.1",
+  "packages": {
+    "streamlit": "1.63.0",
+    "openai": "2.49.0",
+    "python-dotenv": "1.2.3"
+  },
+  "api_requests": 0,
+  "cases": [
+    {
+      "case": "活動地點在哪裡？",
+      "result": [
+        [
+          0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "case": "這場讀書交流辦在哪個空間？",
+      "result": []
+    },
+    {
+      "case": "參加費用是多少？",
+      "result": [
+        [
+          2,
+          0.894
+        ]
+      ]
+    },
+    {
+      "case": "火星的平均氣溫是多少？",
+      "result": []
+    },
+    {
+      "case": "只改門檻0→0.1",
+      "result": "2段→1段；同一批向量未重建，0次API"
+    },
+    {
+      "case": "最後哪天中午以前要填表？",
+      "result": "空結果；離線規則全零。改寫題有原文答案，文件外題沒有"
+    },
+    {
+      "case": "台北101有多高？",
+      "result": "空結果；離線規則全零。改寫題有原文答案，文件外題沒有"
+    },
+    {
+      "case": "成功後提交空白問題",
+      "result": "拒絕；清除舊結果與下載"
+    },
+    {
+      "case": "修正回有效問題再送出",
+      "result": "恢復chunk 2與下載"
+    },
+    {
+      "case": "清除結果",
+      "result": "紀錄與下載已清除"
+    },
+    {
+      "case": "切換真實模式但不提交",
+      "result": "清除離線結果，0次API"
+    }
+  ],
+  "files": {
+    "B1_offline.json": {
+      "sha256": "9e0691d37d02febbee30609f116c04ba4e2d3c110fdd6e5314ba6aee803ddb8b",
+      "query": "活動地點在哪裡？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": [
+        [
+          0,
+          1.0
+        ]
+      ]
+    },
+    "B2_offline.json": {
+      "sha256": "097ecc85f21c114ee5e3ab42a15060f7ca9986ca5e0dec54833c94858e83939e",
+      "query": "這場讀書交流辦在哪個空間？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": []
+    },
+    "B3_offline.json": {
+      "sha256": "5b9a632177b436d0d1cf62b97510e5cc43d39b73ffba017b11c317ec5fc3428f",
+      "query": "參加費用是多少？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": [
+        [
+          2,
+          0.8944271909999159
+        ]
+      ]
+    },
+    "B4_offline.json": {
+      "sha256": "f08673f8ad6f59f24271575c86cfbd53405bd696c26ba8e3a9fc083167a1770f",
+      "query": "火星的平均氣溫是多少？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": []
+    },
+    "HW1_original_threshold0.json": {
+      "sha256": "217bbd570c484a65f5e59896cb1f3dfe16783744ec43b202f842f7d718befc78",
+      "query": "說明會的報名截止時間是什麼時候？",
+      "top_k": 2,
+      "min_score": 0.0,
+      "hits": [
+        [
+          2,
+          1.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ]
+    },
+    "HW2_original_threshold01.json": {
+      "sha256": "02dd78ddb20d2e294bfac86afc27f14522685db395710bc62975a55a95fbb3f4",
+      "query": "說明會的報名截止時間是什麼時候？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": [
+        [
+          2,
+          1.0
+        ]
+      ]
+    },
+    "HW3_paraphrase.json": {
+      "sha256": "dfbc0e87cca49c524470b4ce2e5799a5a6243972eab062a2dfb907a2b4ea5f37",
+      "query": "最後哪天中午以前要填表？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": []
+    },
+    "HW4_outside.json": {
+      "sha256": "7335078e0aef22d4ad1925ff16fc7218a97eadfface80b76be87fe7fac0b6d7f",
+      "query": "台北101有多高？",
+      "top_k": 2,
+      "min_score": 0.1,
+      "hits": []
+    }
+  }
+}
