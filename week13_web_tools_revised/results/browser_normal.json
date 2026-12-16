@@ -1,0 +1,85 @@
+{
+  "answer": "Python 3.10.0 正式版的發布日期是 **2021 年 10 月 4 日**。這可由 Python 官方下載頁面的 release date 與《What’s New in Python 3.10》兩處一致確認。([python.org](https://www.python.org/downloads/release/python-3100/?utm_source=openai))\n\n**有。** Python 3.10 系列新增了 **結構化模式比對（Structural Pattern Matching）**，官方文件在 3.10 的新功能摘要中列出 **PEP 634**（以及 PEP 635、PEP 636），並明確說明已加入 `match` / `case` 的 pattern matching 語法。([docs.python.org](https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai))\n\n如果你要，我也可以順手幫你整理：\n1. 3.10 的主要新增功能清單，或  \n2. `match` / `case` 的官方範例。",
+  "citations": [
+    {
+      "title": "Python Release Python 3.10.0 | Python.org",
+      "url": "https://www.python.org/downloads/release/python-3100/?utm_source=openai"
+    },
+    {
+      "title": "What’s New In Python 3.10 — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai"
+    }
+  ],
+  "consulted_urls": [
+    "https://docs.python.org/3.10/whatsnew/3.10.html?highlight=socket",
+    "https://docs.python.org/3/whatsnew/3.10.html",
+    "https://www.python.org/downloads/release/python-3100/",
+    "https://docs.python.org/3/whatsnew/3.10.html?highlight=structural+pattern+matching",
+    "https://www.python.org/doc/versions/",
+    "https://docs.python.org/zh-tw/3/whatsnew/3.10.html",
+    "https://www.python.org/downloads/release/python-31010/",
+    "https://docs.python.org/3.10/whatsnew/3.10.html",
+    "https://www.python.org/downloads/release/python-3101/",
+    "https://www.python.org/downloads/release/python-3100b1/",
+    "https://www.python.org/downloads/release/python-3100/?roistat_visit=860169",
+    "https://www.python.org/downloads/release/python-3100rc1/",
+    "https://www.python.org/downloads/release/python-3100/?utm_source=openai",
+    "https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai"
+  ],
+  "search_queries": [
+    "Python 3.10 release date structural pattern matching"
+  ],
+  "question": "Python 3.10.0 正式版在哪一天發布？該系列新增了結構化模式比對嗎？",
+  "task": {
+    "query": "Python 3.10 release date structural pattern matching",
+    "allowed_domains": [
+      "docs.python.org",
+      "www.python.org"
+    ]
+  },
+  "model": "gpt-5.4-mini",
+  "function_call": {
+    "name": "prepare_search",
+    "call_id": "call_4601d79cd0484d9b900d1f323570762b",
+    "arguments": {
+      "search_query": "Python 3.10 release date structural pattern matching",
+      "scope": "Python"
+    }
+  },
+  "queried_at_utc": "2026-12-16T10:46:45.692592+00:00",
+  "publication_date": null,
+  "usage": [
+    {
+      "input_tokens": 423,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 32,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 455
+    },
+    {
+      "input_tokens": 8664,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 273,
+      "output_tokens_details": {
+        "reasoning_tokens": 44
+      },
+      "total_tokens": 8937
+    }
+  ]
+}

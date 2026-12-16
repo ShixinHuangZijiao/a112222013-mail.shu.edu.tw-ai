@@ -1,0 +1,64 @@
+{
+  "tested_at": "2026-12-16T18:50:00+08:00",
+  "execution": "ChatGPT in-app browser，實際操作原student/app.py；非AppTest",
+  "url": "http://127.0.0.1:8513/",
+  "python": "3.14.11",
+  "connection": "沙箱內服務曾無法回應；改在沙箱外啟動僅限127.0.0.1的同一App後，health回傳ok，瀏覽器正常載入",
+  "offline_checks_passed": [
+    "Python正常離線送出：query與兩個官方網域正確，無答案或下載",
+    "網址參數：拒絕https://docs.python.org，舊規格清除",
+    "修正重測：改回有效關鍵字後恢復規格",
+    "不在範圍：拒絕並顯示本週不搜尋",
+    "空白問題：拒絕，問題須為1至300字元",
+    "清除結果：清除錯誤與規格",
+    "缺金鑰預檢：請設定OPENAI_API_KEY，不顯示或提交金鑰",
+    "Streamlit範圍與strip：只顯示docs.streamlit.io，query移除首尾空白",
+    "301字問題：拒絕，舊規格清除",
+    "81字search_query：拒絕，長度須1至80字元",
+    "空白search_query：拒絕",
+    "大寫WWW網址：拒絕",
+    "連續錯誤後改回有效Streamlit輸入：恢復正常"
+  ],
+  "new_OpenAI_API_requests": 4,
+  "status": "PASS; offline and real API browser interactions completed",
+  "remaining": [],
+  "notes": "實際瀏覽器操作原App，未用AppTest／回放／假答案；原App程式未更動。既有Notebook及Colab AppTest各4次Responses＋2次搜尋；本次另4＋2，有紀錄合計12次Responses＋6次搜尋。金鑰只留本機.env，不提交。",
+  "real_api_checks_passed": [
+    "正常題：Python範圍、日期與match/case答案、兩個官方來源按鈕顯示",
+    "點擊下載，確實產生瀏覽器下載檔；本機解析與來源鏈驗證通過",
+    "來源按鈕在新分頁開啟官方發布頁，確認2021-10-04",
+    "Main menu Rerun後再次下載，與原檔逐byte一致，call_id及查詢時間未變",
+    "表單改字未送出時保持上次結果",
+    "不足題：承認無20%保證，1個官方來源，實際下載並通過來源鏈",
+    "不足題來源按鈕開啟官方3.15.3文件，主題3.10，更新2026-12-16 09:23 UTC",
+    "成功後送空白：顯示長度錯誤，舊答案、引用與下載全部清除",
+    "最後清除錯誤並關閉API"
+  ],
+  "completed_web_search": 2,
+  "automatic_retries": 0,
+  "downloads": [
+    {
+      "file": "browser_normal.json",
+      "queried_at_utc": "2026-12-16T10:46:45.692592+00:00",
+      "citations": 2,
+      "call_id": "call_4601d79cd0484d9b900d1f323570762b",
+      "usage_total_tokens": [
+        455,
+        8937
+      ],
+      "sha256": "aed17fff09d2229b77f9b9a8ca78cf25bfeb5ef50594c7373237be24e61e6d67"
+    },
+    {
+      "file": "browser_insufficient.json",
+      "queried_at_utc": "2026-12-16T10:47:59.960099+00:00",
+      "citations": 1,
+      "call_id": "call_1e9d523ba22b4d60b9868a0fa9a99936",
+      "usage_total_tokens": [
+        456,
+        9030
+      ],
+      "sha256": "2df782dc542a919567dc06dfa7dbf85a465ede53c89de695fe9ab363ba5ff43d"
+    }
+  ],
+  "rerun_download_exact_bytes_equal": true
+}

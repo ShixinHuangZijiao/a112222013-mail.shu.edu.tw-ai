@@ -18,7 +18,11 @@
   "actual_app_web_search": 2,
   "real_api_failures": [],
   "final_colab_rerun_new_OpenAI_requests": 0,
-  "manual_browser_app_test": "not tested; localhost inaccessible from built-in browser; original App exercised through Streamlit AppTest",
+  "manual_browser_app_test": "PASS; 13 offline/preflight checks plus two real API searches, actual browser downloads, citation buttons, rerun, invalid-submit clearing",
   "secret_scan": "no sk- token patterns, .env or real secrets.toml in deliverables",
-  "notebook_sha256": "6a724ed82d32c7828810433e3ae88354d427f72166506ac5343925466528ff6d"
+  "notebook_sha256": "6a724ed82d32c7828810433e3ae88354d427f72166506ac5343925466528ff6d",
+  "browser_api_responses": 4,
+  "browser_web_search": 2,
+  "all_recorded_responses": 12,
+  "all_recorded_web_search": 6
 }
