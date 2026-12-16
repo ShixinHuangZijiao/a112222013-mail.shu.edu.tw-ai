@@ -25,7 +25,7 @@
 
 Colab在Notebook執行同一學生App的AppTest，不啟動Streamlit網頁伺服器。兩題經實際OpenAI client跑完固定兩階段，非模擬回應；JSON保存App實際傳給st.download_button的資料。成功後rerun不重新請求，成功後再送空白清除舊結果及下載。
 
-可視瀏覽器App操作未驗證：內建瀏覽器無法連上本機localhost，已停止該次伺服器。所有App測試都標示AppTest，沒有宣稱真人手動點過下載。
+瀏覽器補測已完成：內建瀏覽器實際操作原App，13項離線／預檢及正常、不足兩題真實搜尋通過。引用按鈕可開官方新分頁；兩份JSON確實由瀏覽器下載並通過來源鏈檢查。Main menu Rerun後再次下載與原檔逐byte相同；表單改字不自動搜尋，成功後送空白會清除答案、引用與下載。最後已關閉API。見results/browser_test.json及browser_normal.json／browser_insufficient.json。原App程式未變更，沒有使用回放或假答案。
 
 ## 安裝與啟動
 
@@ -55,7 +55,8 @@ py -3.14 -m venv .venv
 | 原Notebook已有兩筆（09:52 UTC） | 4 | 2 | notebook_original_1／2.json，沒有重送 |
 | 本次App兩題（10:17 UTC） | 4 | 2 | 各2次Responses＋1次搜尋；無重試 |
 | 離線、一般rerun與15-1讀回 | 0 | 0 | 不新增模型請求 |
-| 上述有紀錄的合計 | 8 | 4 | 不推算帳號其他歷史使用 |
+| 瀏覽器補測兩題（10:46／10:47 UTC） | 4 | 2 | 真實點擊送出與下載，無重試 |
+| 上述有紀錄的合計 | 12 | 6 | 不推算帳號其他歷史使用 |
 
 App正常題兩次Responses的total_tokens為455、8876；不足題為455、9071。完整usage原樣保留，搜尋工具另有費用，未把token數換算成固定金額。
 
@@ -65,5 +66,5 @@ App正常題兩次Responses的total_tokens為455、8876；不足題為455、9071
 
 教材取自[老師week13](https://github.com/shuochenghu/115_1_GenAI-App-Development-Student/tree/main/week13)，版本e8d32fd。沒有複製教師答案；A沿用使用者已完成版本，其餘函式未改。
 
-Codex協助：讀講義、沿用A、在Python3.14及Colab執行AppTest、保存實際匯出資料、開官方原頁核對、填B、完成15-1與README、同步Colab及GitHub。不是本人逐項手動操作的紀錄。
+Codex協助：讀講義、沿用A、在Python3.14及Colab執行AppTest、保存實際匯出資料、開官方原頁核對、填B、完成15-1與README、同步Colab及GitHub；另以瀏覽器完成真實送出、引用按鈕、下載與狀態測試。這是Codex操作紀錄，未冒稱學生本人操作。
 
