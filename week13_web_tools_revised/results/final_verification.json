@@ -1,7 +1,7 @@
 {
   "notebook_id": "1kAUzbQ7EfNX9rXlbL_mo0BLNx4PmMo_V",
-  "notebook_cells": 40,
-  "code_cells": 18,
+  "notebook_cells": 44,
+  "code_cells": 21,
   "execution_errors": 0,
   "all_7_switches_false": true,
   "app_A_equals_notebook_A": true,
@@ -9,7 +9,9 @@
   "teacher_commit": "e8d32fd",
   "record_readbacks": {
     "app_normal": "PASS; 2 citations",
-    "app_insufficient": "PASS; 1 citation"
+    "app_insufficient": "PASS; 1 citation",
+    "browser_normal": "PASS; 2 citations",
+    "browser_insufficient": "PASS; 1 citation"
   },
   "local_python": "3.14.11",
   "dependency_check": "uv pip check: all 49 installed packages compatible",
@@ -20,7 +22,7 @@
   "final_colab_rerun_new_OpenAI_requests": 0,
   "manual_browser_app_test": "PASS; 13 offline/preflight checks plus two real API searches, actual browser downloads, citation buttons, rerun, invalid-submit clearing",
   "secret_scan": "no sk- token patterns, .env or real secrets.toml in deliverables",
-  "notebook_sha256": "6a724ed82d32c7828810433e3ae88354d427f72166506ac5343925466528ff6d",
+  "notebook_sha256": "1f70ec33ddd6d5701eea827ef0c03637709d170946f85e0e5b0b5b0cd3ef4691",
   "browser_api_responses": 4,
   "browser_web_search": 2,
   "all_recorded_responses": 12,

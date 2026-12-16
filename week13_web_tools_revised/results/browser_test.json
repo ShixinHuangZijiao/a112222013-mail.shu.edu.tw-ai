@@ -1,5 +1,4 @@
 {
-  "tested_at": "2026-12-16T18:50:00+08:00",
   "execution": "ChatGPT in-app browser，實際操作原student/app.py；非AppTest",
   "url": "http://127.0.0.1:8513/",
   "python": "3.14.11",
@@ -60,5 +59,10 @@
       "sha256": "2df782dc542a919567dc06dfa7dbf85a465ede53c89de695fe9ab363ba5ff43d"
     }
   ],
-  "rerun_download_exact_bytes_equal": true
+  "rerun_download_exact_bytes_equal": true,
+  "test_date": "2026-12-16 (UTC+08:00)",
+  "real_api_query_times_utc": [
+    "2026-12-16T10:46:45.692592+00:00",
+    "2026-12-16T10:47:59.960099+00:00"
+  ]
 }
