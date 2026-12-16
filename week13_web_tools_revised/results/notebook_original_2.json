@@ -1,0 +1,50 @@
+{
+  "question": "Python 3.10 的結構化模式比對能保證所有程式都比 if/elif 快至少 20% 嗎？",
+  "model": "gpt-5.4-mini",
+  "origin": "Notebook 真實測試",
+  "queried_at_utc": "2026-12-16T09:52:56.438045+00:00",
+  "responses_attempted": 2,
+  "web_search_limit": 1,
+  "status": "success",
+  "function_call": {
+    "name": "prepare_search",
+    "call_id": "call_c2bc410da1d0462880ec1797fa29ede7",
+    "arguments": {
+      "search_query": "Python 3.10 structural pattern matching performance if elif",
+      "scope": "Python"
+    }
+  },
+  "task": {
+    "query": "Python 3.10 structural pattern matching performance if elif",
+    "allowed_domains": [
+      "docs.python.org",
+      "www.python.org"
+    ]
+  },
+  "web_search_completed": 1,
+  "answer": "不能。根據 Python 官方文件，`match/case` 是一種**語法與控制流程**機制，用來依資料的型態與結構做比對；官方說明也明確把它和一連串 `if` 條件做類比，但**沒有任何保證**說它對「所有程式」都至少比 `if/elif` 快 20%。官方 FAQ 反而強調：效能特性會因 Python 實作而異，且應先找出熱點，再用 `profile`、`timeit` 實測。([docs.python.org](https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai))\n\n所以較準確的結論是：\n\n- `match/case` 在某些情境可能更清楚，甚至可能更快。\n- 但**不能保證**所有程式都快 20%。\n- 若你在意效能，應以實際 benchmark 為準。([docs.python.org](https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai))\n\n如果你要，我可以再幫你整理「哪些情況 `match` 可能比 `if/elif` 更適合」的官方文件依據。",
+  "citations": [
+    {
+      "title": "What’s New In Python 3.10 — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai"
+    }
+  ],
+  "consulted_urls": [
+    "https://docs.python.org/3/whatsnew/3.10.html",
+    "https://docs.python.org/sv/3/whatsnew/3.10.html",
+    "https://docs.python.org/pa/3/reference/compound_stmts.html",
+    "https://docs.python.org/3.10/reference/compound_stmts.html?highlight=while",
+    "https://docs.python.org/3.10/faq/programming.html",
+    "https://docs.python.org/3.14/reference/compound_stmts.html",
+    "https://docs.python.org/3.10/faq/design.html?highlight=borrowed+reference",
+    "https://docs.python.org/3.12/reference/compound_stmts.html",
+    "https://docs.python.org/fa/3.10/tutorial/controlflow.html",
+    "https://docs.python.org/bn-in/3.13/whatsnew/3.10.html",
+    "https://docs.python.org/3.15/reference/compound_stmts.html",
+    "https://docs.python.org/de/3.11/faq/design.html",
+    "https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai"
+  ],
+  "search_queries": [
+    "Python 3.10 structural pattern matching performance if elif"
+  ]
+}

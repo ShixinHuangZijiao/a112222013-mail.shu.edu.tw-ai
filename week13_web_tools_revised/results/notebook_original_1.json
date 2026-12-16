@@ -1,0 +1,55 @@
+{
+  "question": "Python 3.10.0 正式版在哪一天發布？該系列新增了結構化模式比對嗎？",
+  "model": "gpt-5.4-mini",
+  "origin": "Notebook 真實測試",
+  "queried_at_utc": "2026-12-16T09:52:50.017541+00:00",
+  "responses_attempted": 2,
+  "web_search_limit": 1,
+  "status": "success",
+  "function_call": {
+    "name": "prepare_search",
+    "call_id": "call_003f0ebbb13a437a9d349f4d94599672",
+    "arguments": {
+      "search_query": "Python 3.10.0 release date structural pattern matching",
+      "scope": "Python"
+    }
+  },
+  "task": {
+    "query": "Python 3.10.0 release date structural pattern matching",
+    "allowed_domains": [
+      "docs.python.org",
+      "www.python.org"
+    ]
+  },
+  "web_search_completed": 1,
+  "answer": "Python 3.10.0 正式版的發布日期是 **2021 年 10 月 4 日**。([python.org](https://www.python.org/downloads/release/python-3100/?utm_source=openai))\n\n是，**Python 3.10 系列新增了結構化模式比對（Structural Pattern Matching）**；官方「What’s New in Python 3.10」列出 PEP 634/635/636，並說明新增了 `match` 與 `case` 的模式比對語法。([docs.python.org](https://docs.python.org/3.10/whatsnew/3.10.html?highlight=socket&utm_source=openai))\n\n如果你要，我也可以順手幫你整理成一句適合引用的答案。",
+  "citations": [
+    {
+      "title": "Python Release Python 3.10.0 | Python.org",
+      "url": "https://www.python.org/downloads/release/python-3100/?utm_source=openai"
+    },
+    {
+      "title": "What’s New In Python 3.10 — Python 3.10.21 documentation",
+      "url": "https://docs.python.org/3.10/whatsnew/3.10.html?highlight=socket&utm_source=openai"
+    }
+  ],
+  "consulted_urls": [
+    "https://www.python.org/downloads/release/python-3100/",
+    "https://docs.python.org/3.10/whatsnew/3.10.html?highlight=socket",
+    "https://docs.python.org/3/whatsnew/3.10.html",
+    "https://www.python.org/doc/versions/",
+    "https://docs.python.org/3/whatsnew/3.10.html?highlight=structural+pattern+matching",
+    "https://docs.python.org/3.10/whatsnew/3.10.html",
+    "https://www.python.org/downloads/release/python-3100/?roistat_visit=860169",
+    "https://www.python.org/downloads/release/python-31010/",
+    "https://www.python.org/downloads/release/python-3100b1/",
+    "https://www.python.org/downloads/release/python-3100rc1/",
+    "https://www.python.org/downloads/release/python-3101/",
+    "https://www.python.org/downloads/release/python-3100a7/",
+    "https://www.python.org/downloads/release/python-3100/?utm_source=openai",
+    "https://docs.python.org/3.10/whatsnew/3.10.html?highlight=socket&utm_source=openai"
+  ],
+  "search_queries": [
+    "Python 3.10.0 release date structural pattern matching"
+  ]
+}
