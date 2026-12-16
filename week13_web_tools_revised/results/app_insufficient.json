@@ -1,0 +1,80 @@
+{
+  "answer": "不行，**官方文件無法支持「Python 3.10 的結構化模式比對能保證所有程式都比 `if/elif` 快至少 20%」**這個說法。Python 3.10 的官方文件只說明它**新增了** `match` / `case` 語法，並描述其比對流程；文件中沒有任何「一律更快 20%」或類似的性能保證。([docs.python.org](https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai))\n\n更精確地說，官方文件強調的是：`match` 會**依序**比對各個 `case`，從上到下直到成功為止；這表示實際效能會受模式種類、命中位置、守衛條件等影響，不能直接推出固定的 20% 加速保證。這是根據文件描述作出的推論，而不是文件明說的保證。([docs.python.org](https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai))\n\n如果你要，我可以再幫你整理成一句適合寫在技術文件或 code review 裡的表述。",
+  "citations": [
+    {
+      "title": "What’s New In Python 3.10 — Python 3.15.3 documentation",
+      "url": "https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai"
+    }
+  ],
+  "consulted_urls": [
+    "https://docs.python.org/3/whatsnew/3.10.html",
+    "https://docs.python.org/sv/3/whatsnew/3.10.html",
+    "https://docs.python.org/3/whatsnew/3.10.html?highlight=structural+pattern+matching",
+    "https://docs.python.org/pa/3/reference/compound_stmts.html",
+    "https://docs.python.org/bn-in/3.13/whatsnew/3.10.html",
+    "https://www.python.org/downloads/release/python-3100b2/",
+    "https://www.python.org/downloads/release/python-3100/",
+    "https://www.python.org/downloads/release/python-31010/",
+    "https://www.python.org/downloads/release/python-3104/",
+    "https://www.python.org/downloads/release/python-3106/",
+    "https://www.python.org/downloads/release/python-3102/",
+    "https://www.python.org/downloads/release/python-31011/",
+    "https://docs.python.org/3/whatsnew/3.10.html?utm_source=openai"
+  ],
+  "search_queries": [
+    "structural pattern matching performance"
+  ],
+  "question": "Python 3.10 的結構化模式比對能保證所有程式都比 if/elif 快至少 20% 嗎？",
+  "task": {
+    "query": "structural pattern matching performance",
+    "allowed_domains": [
+      "docs.python.org",
+      "www.python.org"
+    ]
+  },
+  "model": "gpt-5.4-mini",
+  "function_call": {
+    "name": "prepare_search",
+    "call_id": "call_635f43c5bf854f0ba27b29ab021da8e9",
+    "arguments": {
+      "search_query": "structural pattern matching performance",
+      "scope": "Python"
+    }
+  },
+  "queried_at_utc": "2026-12-16T10:17:25.219920+00:00",
+  "publication_date": null,
+  "usage": [
+    {
+      "input_tokens": 428,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 27,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 455
+    },
+    {
+      "input_tokens": 8749,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 4352,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        }
+      },
+      "output_tokens": 322,
+      "output_tokens_details": {
+        "reasoning_tokens": 39
+      },
+      "total_tokens": 9071
+    }
+  ]
+}
