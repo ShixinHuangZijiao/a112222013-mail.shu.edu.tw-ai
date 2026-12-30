@@ -1,0 +1,47 @@
+{
+  "question": "Python 官方文件是否已公布 4.0 版確切發布日期？",
+  "model": "OFFLINE_SIMULATED_NOT_OPENAI",
+  "steps": [
+    {
+      "turn": 1,
+      "tool": "search_official",
+      "arguments": {
+        "search_query": "release date",
+        "scope": "Python"
+      },
+      "result": {
+        "summary": "模擬無候選",
+        "candidates": []
+      }
+    },
+    {
+      "turn": 2,
+      "tool": "search_official",
+      "arguments": {
+        "search_query": "release roadmap",
+        "scope": "Python"
+      },
+      "result": {
+        "summary": "模擬無候選",
+        "candidates": []
+      }
+    },
+    {
+      "turn": 3,
+      "tool": "search_official",
+      "arguments": {
+        "search_query": "third search",
+        "scope": "Python"
+      },
+      "blocked": "search_limit"
+    }
+  ],
+  "pages": {},
+  "answer": {
+    "status": "insufficient",
+    "answer": "搜尋已達上限，資料不足。",
+    "source_ids": []
+  },
+  "stop": "insufficient",
+  "api_calls": 6
+}

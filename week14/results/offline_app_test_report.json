@@ -1,0 +1,48 @@
+{
+  "mode": "AppTest with mocked OpenAI and HTTP: not live",
+  "real_api_requests": 0,
+  "cases": [
+    {
+      "case": "A offline button",
+      "teacher_a_cases": 8,
+      "real_api_requests": 0,
+      "passed": true
+    },
+    {
+      "case": "normal",
+      "stop": "answered",
+      "simulated_responses": 4,
+      "simulated_http": 1,
+      "real_api_requests": 0,
+      "download_matches_state": true,
+      "rerun_does_not_request": true
+    },
+    {
+      "case": "insufficient",
+      "stop": "insufficient",
+      "simulated_responses": 5,
+      "simulated_http": 0,
+      "real_api_requests": 0,
+      "download_matches_state": true,
+      "rerun_does_not_request": true
+    },
+    {
+      "case": "search_limit",
+      "stop": "insufficient",
+      "simulated_responses": 6,
+      "simulated_http": 0,
+      "real_api_requests": 0,
+      "download_matches_state": true,
+      "rerun_does_not_request": true
+    },
+    {
+      "case": "repeat",
+      "stop": "insufficient",
+      "simulated_responses": 4,
+      "simulated_http": 0,
+      "real_api_requests": 0,
+      "download_matches_state": true,
+      "rerun_does_not_request": true
+    }
+  ]
+}
